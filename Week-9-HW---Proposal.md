@@ -3,3 +3,6 @@
 Final Project Idea:
 
 For my final project, I want to develop a mobile language-learning game inspired by Duolingo Adventures. The game will simulate the experience of moving to a new country and learning its language through everyday interactions. There will be regular lessons for grammar before players are dropped into a new map. I am planning to use SpriteKit for this.
+
+Rather than primarily relying on flashcards and quizzes, players will learn vocabulary and practice conversational skills by exploring a top-down, cartoon-style world, interacting with NPCs, and completing tasks. Players will receive short explanations of grammar and vocabulary before applying what they've learned in practical situations.
+
